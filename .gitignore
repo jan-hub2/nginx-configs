@@ -1,0 +1,7 @@
+# jan-hub2/nginx-configs
+.env.local
+.cache/
+Thumbs.db
+.pytest_cache/
+*.log
+.DS_Store
